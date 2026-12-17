@@ -1,0 +1,5 @@
+git init -b main
+git add .
+git commit -m "GHOSTFLAP Android release"
+git remote add origin https://github.com/matrixcruz545-glitch/ghostflap-android.git
+git push -u origin main
